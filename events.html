@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Events | EventHub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header class="site-header">
+
+    <a class="brand" href="index.html">
+        <span class="brand-mark">E</span> EventHub
+    </a>
+
+    <nav class="nav">
+
+        <a href="index.html">Home</a>
+
+        <a class="active" href="events.html">Events</a>
+
+        <a href="registrations.html">Register</a>
+
+        <a href="index.html#contact">Contact</a>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+    <section class="page-hero">
+
+        <p class="eyebrow">
+            FIND YOUR NEXT EXPERIENCE
+        </p>
+
+        <h1>
+            Explore events<span>.</span>
+        </h1>
+
+        <p>
+            From fresh ideas to unforgettable experiences,
+            there's something for everyone.
+        </p>
+
+    </section>
+
+
+    <section class="section listing-section">
+
+        <div class="filter-bar">
+
+            <label class="search-box">
+
+                <span>⌕</span>
+
+                <input
+                    id="eventSearch"
+                    type="search"
+                    placeholder="Search events by name..."
+                    onkeyup="filterEvents()"
+                >
+
+            </label>
+
+
+            <select
+                id="categoryFilter"
+                onchange="filterEvents()"
+            >
+
+                <option value="All">All categories</option>
+
+                <option>Technical Workshop</option>
+
+                <option>Seminar</option>
+
+                <option>Coding Competition</option>
+
+                <option>Cultural Event</option>
+
+                <option>Career Development</option>
+
+            </select>
+
+        </div>
+
+
+        <p id="eventResultCount" class="result-count"></p>
+
+
+        <div id="allEvents" class="event-grid"></div>
+
+
+        <p id="noEvents" class="empty-state hidden">
+
+            No matching events found.
+            Try another search or category.
+
+        </p>
+
+    </section>
+
+</main>
+
+
+<div id="eventModal" class="modal hidden">
+
+    <div class="modal-card">
+
+        <button
+            class="modal-close"
+            onclick="closeEventModal()"
+        >
+            ×
+        </button>
+
+        <div id="modalContent"></div>
+
+    </div>
+
+</div>
+
+
+<footer class="footer compact-footer">
+
+    <div>
+
+        <a class="brand footer-brand" href="index.html">
+            <span class="brand-mark">E</span> EventHub
+        </a>
+
+        <p>Discover. Participate. Connect.</p>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 EventHub.
+    </div>
+
+</footer>
+
+
+<script src="js/events.js"></script>
+
+</body>
+</html>

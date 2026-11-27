@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration | EventHub</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header class="site-header">
+
+    <a class="brand" href="index.html">
+        <span class="brand-mark">E</span> EventHub
+    </a>
+
+    <nav class="nav">
+
+        <a href="index.html">Home</a>
+
+        <a href="events.html">Events</a>
+
+        <a class="active" href="registrations.html">Register</a>
+
+        <a href="index.html#contact">Contact</a>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+    <section class="page-hero">
+
+        <p class="eyebrow">SAVE YOUR SPOT</p>
+
+        <h1>
+            Join the experience<span>.</span>
+        </h1>
+
+        <p>
+            Complete the form below to register for an upcoming event.
+        </p>
+
+    </section>
+
+
+    <section class="section registration-layout">
+
+        <div class="form-panel">
+
+            <div class="panel-heading">
+
+                <p class="eyebrow">PARTICIPANT DETAILS</p>
+
+                <h2>Event registration</h2>
+
+                <p>Fields marked with * are required.</p>
+
+            </div>
+
+
+            <form id="registrationForm" novalidate>
+
+                <div class="form-grid">
+
+
+                    <div class="field">
+
+                        <label for="fullName">
+                            Full name *
+                        </label>
+
+                        <input
+                            id="fullName"
+                            type="text"
+                            placeholder="Enter your full name"
+                        >
+
+                        <small class="error" id="nameError"></small>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="email">
+                            Email address *
+                        </label>
+
+                        <input
+                            id="email"
+                            type="email"
+                            placeholder="name@example.com"
+                        >
+
+                        <small class="error" id="emailError"></small>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="mobile">
+                            Mobile number *
+                        </label>
+
+                        <input
+                            id="mobile"
+                            type="tel"
+                            maxlength="10"
+                            placeholder="10-digit mobile number"
+                        >
+
+                        <small class="error" id="mobileError"></small>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label>Gender *</label>
+
+                        <div class="radio-row">
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="gender"
+                                    value="Female"
+                                >
+                                Female
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="gender"
+                                    value="Male"
+                                >
+                                Male
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="gender"
+                                    value="Other"
+                                >
+                                Other
+                            </label>
+
+                        </div>
+
+                        <small class="error" id="genderError"></small>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="department">
+                            Department *
+                        </label>
+
+                        <select id="department">
+
+                            <option value="">
+                                Select department
+                            </option>
+
+                            <option>Computer Science</option>
+                            <option>Electronics</option>
+                            <option>Electrical</option>
+                            <option>Mechanical</option>
+                            <option>Civil</option>
+                            <option>Other</option>
+
+                        </select>
+
+                        <small class="error" id="departmentError"></small>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="year">
+                            Year of study *
+                        </label>
+
+                        <select id="year">
+
+                            <option value="">
+                                Select year
+                            </option>
+
+                            <option>First Year</option>
+                            <option>Second Year</option>
+                            <option>Third Year</option>
+                            <option>Final Year</option>
+                            <option>Faculty</option>
+
+                        </select>
+
+                        <small class="error" id="yearError"></small>
+
+                    </div>
+
+
+                    <div class="field full-width">
+
+                        <label for="selectedEvent">
+                            Selected event *
+                        </label>
+
+                        <select id="selectedEvent">
+
+                            <option value="">
+                                Select an event
+                            </option>
+
+                        </select>
+
+                        <small class="error" id="eventError"></small>
+
+                    </div>
+
+
+                    <div class="field full-width">
+
+                        <label>
+                            Areas of interest *
+                            <span class="muted">
+                                (choose at least one)
+                            </span>
+                        </label>
+
+                        <div class="check-row">
+
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    name="interest"
+                                    value="Technology"
+                                >
+                                Technology
+                            </label>
+
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    name="interest"
+                                    value="Creativity"
+                                >
+                                Creativity
+                            </label>
+
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    name="interest"
+                                    value="Leadership"
+                                >
+                                Leadership
+                            </label>
+
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    name="interest"
+                                    value="Communication"
+                                >
+                                Communication
+                            </label>
+
+                        </div>
+
+                        <small class="error" id="interestError"></small>
+
+                    </div>
+
+
+                    <div class="field full-width">
+
+                        <label for="comments">
+                            Additional comments
+                        </label>
+
+                        <textarea
+                            id="comments"
+                            rows="3"
+                            placeholder="Anything you would like us to know?"
+                        ></textarea>
+
+                    </div>
+
+
+                </div>
+
+
+                <button
+                    class="btn btn-primary submit-btn"
+                    type="submit"
+                >
+                    Complete registration →
+                </button>
+
+
+                <p
+                    id="formMessage"
+                    class="form-message"
+                    aria-live="polite"
+                ></p>
+
+            </form>
+
+        </div>
+
+
+        <aside class="side-note">
+
+            <div class="note-icon">✦</div>
+
+            <p class="eyebrow">GOOD TO KNOW</p>
+
+            <h3>
+                Your next opportunity starts here.
+            </h3>
+
+            <p>
+                After successful registration, your unique
+                registration ID and details will be displayed below.
+                You can revisit this page to check your registration status.
+            </p>
+
+            <div class="note-divider"></div>
+
+            <div class="note-line">
+                <span>01</span> Choose an event
+            </div>
+
+            <div class="note-line">
+                <span>02</span> Enter your details
+            </div>
+
+            <div class="note-line">
+                <span>03</span> Save your spot
+            </div>
+
+        </aside>
+
+    </section>
+
+
+    <section
+        id="my-registrations"
+        class="section registrations-section"
+    >
+
+        <div class="section-heading">
+
+            <div>
+
+                <p class="eyebrow">YOUR ACTIVITY</p>
+
+                <h2>My registrations</h2>
+
+            </div>
+
+            <span class="table-hint">
+                Saved in this browser
+            </span>
+
+        </div>
+
+
+        <div class="table-wrap">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Registration ID</th>
+                        <th>Participant</th>
+                        <th>Email</th>
+                        <th>Event</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody id="registrationTable"></tbody>
+
+            </table>
+
+        </div>
+
+
+        <p id="noRegistrations" class="empty-state">
+            You haven't registered for any events yet.
+        </p>
+
+    </section>
+
+</main>
+
+
+<footer class="footer compact-footer">
+
+    <div>
+
+        <a class="brand footer-brand" href="index.html">
+            <span class="brand-mark">E</span> EventHub
+        </a>
+
+        <p>Discover. Participate. Connect.</p>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 EventHub.
+    </div>
+
+</footer>
+
+
+<div id="registrationModal" class="modal hidden">
+
+    <div class="modal-card">
+
+        <button
+            class="modal-close"
+            onclick="closeRegistrationModal()"
+        >
+            ×
+        </button>
+
+        <div id="registrationModalContent"></div>
+
+    </div>
+
+</div>
+
+
+<script src="js/registration.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>
